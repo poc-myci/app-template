@@ -1,2 +1,14 @@
 # app-template
-Proof of concept: start a new app for the delivery platform from here
+
+Start a new app for the [delivery platform](https://github.com/poc-myci/delivery) from here. It is a small web server in Node.js. Any language works, as long as there is a `Dockerfile`.
+
+1. Make a public repo from this template:
+
+   ```sh
+   gh repo create poc-myci/my-app --template poc-myci/app-template --public --clone
+   ```
+
+2. Change the code, the `Dockerfile` and `delivery.yaml`. The image has to name its user by a number that is not 0. Push to `main`, which is still open.
+3. Ask for the app in one pull request in `delivery`: see [Add an app](https://github.com/poc-myci/delivery#add-an-app). The platform then adds the workflow files and protects `main`.
+
+Replace this file with one about your app.
